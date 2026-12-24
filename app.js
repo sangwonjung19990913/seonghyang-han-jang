@@ -8,8 +8,8 @@
   var AXES = ['D', 'S'];
 
   var AXIS_INFO = {
-    D: { code: 'D', ko: '지배', en: 'Dominant', desc: '이끌고 설계하는 쪽에 대한 호기심' },
-    S: { code: 'S', ko: '복종', en: 'Submissive', desc: '믿고 맡기며 따르는 쪽에 대한 호기심' }
+    D: { code: 'D', ko: '지배', en: 'Dominant', desc: '명령하고 이끄는 쪽에 대한 호기심' },
+    S: { code: 'S', ko: '복종', en: 'Submissive', desc: '명령에 따르고 맡기는 쪽에 대한 호기심' }
   };
 
   // 관심 영역 5가지 (문항에 영역 표시)
