@@ -6,7 +6,7 @@
 저장용 카드 PNG(1080×1350)를 보여 줍니다.
 
 - 배포: https://sangwonjung19990913.github.io/seonghyang-han-jang/ (GitHub Pages, main / root)
-- 순수 정적 사이트(HTML/CSS/JS). 외부 CDN·서버·추적 없음. 응답은 브라우저 안에서만 처리.
+- 순수 정적 사이트(HTML/CSS/JS). 외부 CDN·서버 없음. 방문 통계는 Google Analytics 4(`G-FX72PQJCMX`)로 쿼리스트링·`#r=` 해시를 뗀 페이지 경로만 익명 집계. 응답은 브라우저 안에서만 처리.
 - 무료 한 장 시리즈: 다른 무료 테스트 → https://linktr.ee/gogo26337
 
 > ⚠️ 「성향 한 장」은 **만 19세 이상 성인 전용**이며, 재미·자기이해를 위한 **자체 제작 무료 테스트**입니다.
@@ -21,6 +21,7 @@
 | `index.html` | 랜딩 + 만 19세 확인 게이트 + 검사 + 결과 (단일 페이지, 섹션 전환) |
 | `styles.css` | 스타일 (아이보리 배경 + 짙은 보라/밤하늘 포인트 + 금색 강조, 모바일 퍼스트 390×844) |
 | `app.js` | 문항 22개 데이터, 연령 게이트, 채점, 유형 판정, 관심 영역 계산, 결과 렌더링, 카드 PNG(canvas) |
+| `analytics.js` | 방문 통계 GA4 (측정 ID `G-FX72PQJCMX`, 쿼리스트링·`#` 해시를 뗀 페이지 경로만 전송) |
 | `privacy.html` | 개인정보 처리방침 (만 19세 이상 대상·연령 확인 메모리 처리 명시) |
 | `404.html` | GitHub Pages 404 |
 | `assets/favicon.svg`, `favicon.ico`, `apple-touch-icon.png` | 로고 마크(초승달 + 별) 아이콘 |
